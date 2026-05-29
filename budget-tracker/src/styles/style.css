@@ -1,0 +1,66 @@
+.container {
+  max-width: 400px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.balance-box {
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.transaction-form input {
+  width: 100%;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.plus { border-right: 5px solid #2ecc71; }
+.minus { border-right: 5px solid #e74c3c; }
+.list {
+  list-style-type: none;
+  padding: 0;
+  margin-bottom: 40px;
+}
+
+.list li {
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  color: #333;
+  display: flex;
+  justify-content: space-between; /* This pushes text to left and money to right */
+  padding: 12px;
+  margin: 10px 0;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Make sure the delete button doesn't overlap text */
+.delete-btn {
+  margin-left: 10px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  padding: 2px 8px;
+}
